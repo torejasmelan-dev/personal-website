@@ -1,0 +1,152 @@
+
+html,body{
+    height: 100%;
+    margin: 0;
+    padding:0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image:url("bg.jpg") ;
+    background: linear-gradient(to bottom,#1a237e, #673ab7);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+    
+}
+
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    text-align: center;
+    color: white;
+    padding: 15px 0;      
+    margin: 40px 0 30px 0; 
+}
+
+h1 {
+    font-size: 45px;
+}
+
+h2 {
+    font-size: 35px;
+    left: 45%;
+    bottom: 0.1%;
+    display: flex;
+    position: relative;
+}
+
+h3 {
+    font-size: 35px;
+}
+
+h4{
+    font-size: 35px;
+    position: relative;
+    left:35%;
+    bottom: 0;
+    display: flex;
+    text-align: justify;
+    color: white;
+    text-decoration: double;
+
+}
+
+
+.intro {
+    font-size: 30px;
+    text-align: justify;
+    color: white;
+    margin: 30px 50px; 
+}
+
+
+.nitro {
+    font-size: 20px;
+    text-align: justify;
+    color: white;
+    margin: 20px 50px; 
+    padding-left:50px;
+    justify-content: center;
+}
+
+
+.nox {
+    font-family: cursive;
+}
+
+.knox {
+    font-family: serif;
+    font-size: 35px;
+    background-color: aquamarine;
+    padding: 10px;
+    margin: 20px 50px; 
+}
+
+.members-nav{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    padding: 20px;
+    margin: 0 auto;
+
+}
+
+.members-nav a{
+    background: radial-gradient(violet,blue);
+    padding: 10px  20px;
+    border-radius: 30px;
+    text-decoration: none;
+    color:rgb(86, 242, 8);
+    font-weight: bold;
+    font-size: 25px;
+    transition:0.3s;
+    
+}
+
+.members-nav a:hover{
+    background-color: #5ba7d1;
+    transform:scale(1.05) ;
+}
+
+.secondary-nav ul{
+    color:#000000;
+    z-index: 1;
+    font-weight: bold;
+    margin-top: 90%;
+    margin-right: 80%;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.secondary-nav a{
+    text-decoration: none;
+    background: #5ba7d1;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+.nav3{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+
+}
+.nav3 .single-btn{
+    text-decoration: double;
+    background-color: rgb(207, 131, 255);
+    color: white;
+    padding:12px  25px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-family: arial;
+}
+.nav3 .single-btn:hover{
+    transition: 0.3;
+    transform: scale(1.05);
+}
+
